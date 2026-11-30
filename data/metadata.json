@@ -1,12 +1,12 @@
 {
-  "last_refresh_utc": "2026-11-23T10:28:48.118658+00:00",
+  "last_refresh_utc": "2026-11-30T11:14:15.430250+00:00",
   "total_normalized": 1000,
   "total_relevant": 0,
   "by_source": {
     "curated_seed": 100,
-    "play_store": 311,
-    "app_store": 420,
-    "youtube": 169
+    "play_store": 305,
+    "app_store": 423,
+    "youtube": 172
   },
   "by_canonical_tag": {},
   "feature_mention_counts": {},

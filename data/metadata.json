@@ -1,18 +1,18 @@
 {
-  "last_refresh_utc": "2026-11-30T11:14:15.430250+00:00",
-  "total_normalized": 1000,
+  "last_refresh_utc": "2026-12-07T11:11:16.835999+00:00",
+  "total_normalized": 999,
   "total_relevant": 0,
   "by_source": {
     "curated_seed": 100,
-    "play_store": 305,
-    "app_store": 423,
-    "youtube": 172
+    "play_store": 303,
+    "app_store": 49,
+    "youtube": 547
   },
   "by_canonical_tag": {},
   "feature_mention_counts": {},
   "scrape_counts_this_run": {
     "play_store": 830,
-    "app_store": 1050
+    "app_store": 50
   },
   "chroma_collection_size": 1889
 }
